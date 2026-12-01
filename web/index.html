@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Banglish Keyboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">অ</span>
+      <div>
+        <h1>Banglish Keyboard</h1>
+        <p class="sub">Type English or Banglish, get বাংলা</p>
+      </div>
+    </div>
+    <div class="modes" role="radiogroup" aria-label="Typing mode">
+      <button data-mode="auto" role="radio">Auto</button>
+      <button data-mode="english" role="radio">English → বাংলা</button>
+      <button data-mode="banglish" role="radio">Banglish</button>
+      <button data-mode="off" role="radio">Off</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="card editor-card">
+      <div class="bar" id="bar" aria-live="polite"></div>
+      <textarea id="ed" spellcheck="false" autocomplete="off" autocapitalize="off"
+        placeholder="Start typing… try “I eat rice” or “ami valo achi”, then press space"></textarea>
+      <div class="preview" id="preview"></div>
+      <div class="toolbar">
+        <label class="toggle"><input type="checkbox" id="opt-smart"><span>Smart grammar</span></label>
+        <label class="toggle"><input type="checkbox" id="opt-formal"><span>Formal (আপনি)</span></label>
+        <label class="toggle"><input type="checkbox" id="opt-dari"><span>. → ।</span></label>
+        <label class="toggle"><input type="checkbox" id="opt-digits"><span>১২৩ digits</span></label>
+        <label class="toggle"><input type="checkbox" id="opt-avro"><span>Avro case (T=ট)</span></label>
+        <span class="grow"></span>
+        <button class="ghost" id="btn-copy">Copy</button>
+        <button class="ghost" id="btn-clear">Clear</button>
+      </div>
+      <p class="keys">
+        <kbd>Space</kbd> or <kbd>Enter</kbd> converts (press <kbd>Enter</kbd> again for a new line) ·<kbd>Tab</kbd> picks the next suggestion · <kbd>Esc</kbd> keeps the word in English ·
+        click a word below the editor to change it · <kbd>Ctrl</kbd>+<kbd>.</kbd> turns Bangla on/off · <kbd>⌘/Ctrl</kbd>+<kbd>Z</kbd> undoes a conversion
+      </p>
+    </section>
+
+    <aside class="card side">
+      <nav class="tabs" role="tablist">
+        <button data-tab="inspect" role="tab">Inspect</button>
+        <button data-tab="teach" role="tab">Teach</button>
+        <button data-tab="convert" role="tab">Convert</button>
+      </nav>
+
+      <div class="panel" data-panel="inspect">
+        <div id="inspect"></div>
+      </div>
+
+      <div class="panel" data-panel="teach">
+        <p class="muted">Add your own words. They always win over the built-in dictionary.</p>
+        <form id="teach-form" class="teach-form">
+          <input id="teach-src" placeholder="English or Banglish (e.g. lol)" autocomplete="off" required>
+          <input id="teach-bn" class="bn" placeholder="বাংলা (e.g. হাহা)" autocomplete="off" required>
+          <button type="submit">Add</button>
+        </form>
+        <ul id="user-list" class="user-list"></ul>
+        <div class="row">
+          <button class="ghost" id="btn-export">Export JSON</button>
+          <label class="ghost file-btn">Import JSON<input type="file" id="file-import" accept="application/json" hidden></label>
+        </div>
+      </div>
+
+      <div class="panel" data-panel="convert">
+        <p class="muted">Paste a whole paragraph to convert it at once.</p>
+        <textarea id="conv-in" rows="5" placeholder="Paste English or Banglish here"></textarea>
+        <div id="conv-out" class="conv-out bn" aria-live="polite"></div>
+        <p class="muted small">Try one:</p>
+        <div id="samples" class="samples"></div>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="foot" id="stats"></footer>
+
+  <script src="../engine/banglish-engine.js"></script>
+  <script src="../engine/data.bundle.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

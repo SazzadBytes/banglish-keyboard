@@ -1,0 +1,11 @@
+{
+  "name": "banglish-keyboard",
+  "version": "0.1.0",
+  "description": "Type English or Banglish, get Bangla. Engine + web playground; Android, macOS and Windows keyboards to follow.",
+  "private": true,
+  "scripts": {
+    "build": "node tools/build-data.js",
+    "test": "node tests/engine.test.js",
+    "start": "node tools/build-data.js && node tools/serve.js"
+  }
+}

@@ -1,0 +1,131 @@
+# Multi-word phrases. Matched before word-by-word translation (longest match wins).
+# Write them in expanded form: "i am" not "i'm", "do not" not "don't" — contractions are expanded first.
+#
+# Format:  english words = বাংলা
+# Add " @v" at the end if the phrase acts as the verb of the sentence (it then moves to the end, like a Bangla verb).
+
+# greetings
+good morning = শুভ সকাল
+good afternoon = শুভ অপরাহ্ন
+good evening = শুভ সন্ধ্যা
+good night = শুভ রাত্রি
+good luck = শুভকামনা
+good bye = বিদায়
+bye bye = বাই বাই
+happy birthday = শুভ জন্মদিন
+happy new year = শুভ নববর্ষ
+happy eid = ঈদ মোবারক
+eid mubarak = ঈদ মোবারক
+welcome home = বাড়িতে স্বাগতম
+long time no see = অনেক দিন দেখা নেই
+nice to meet you = তোমার সাথে দেখা হয়ে ভালো লাগলো
+good to see you = তোমাকে দেখে ভালো লাগলো
+see you = দেখা হবে
+see you later = পরে দেখা হবে
+see you tomorrow = কাল দেখা হবে
+see you soon = শীঘ্রই দেখা হবে
+talk to you later = পরে কথা হবে
+take care = ভালো থেকো
+get well soon = তাড়াতাড়ি সুস্থ হয়ে ওঠো
+
+# thanks & manners
+thank you = ধন্যবাদ
+thank you so much = অনেক ধন্যবাদ
+thank you very much = অনেক ধন্যবাদ
+thanks a lot = অনেক ধন্যবাদ
+you are welcome = কোনো ব্যাপার না
+no problem = কোনো সমস্যা নেই
+excuse me = মাফ করবেন
+i am sorry = আমি দুঃখিত
+never mind = কিছু মনে করো না
+do not worry = চিন্তা করো না
+be careful = সাবধানে থেকো
+well done = শাবাশ
+good job = দারুণ কাজ
+same to you = তোমাকেও
+me too = আমিও
+you too = তোমাকেও
+
+# everyday questions
+how are you = তুমি কেমন আছো
+how are you doing = তুমি কেমন আছো
+how is it going = কেমন চলছে
+what is up = কী খবর
+what is your name = তোমার নাম কী
+my name is = আমার নাম
+how old are you = তোমার বয়স কত
+where are you from = তুমি কোথা থেকে এসেছ
+what happened = কী হয়েছে
+what time is it = কয়টা বাজে
+how much is this = এটার দাম কত
+what is the price = দাম কত
+what do you mean = তুমি কী বোঝাতে চাও
+
+# everyday answers
+i am fine = আমি ভালো আছি
+i am good = আমি ভালো আছি
+i am ok = আমি ঠিক আছি
+i am okay = আমি ঠিক আছি
+i am hungry = আমার খিদে পেয়েছে
+i am thirsty = আমার পিপাসা পেয়েছে
+i do not understand = আমি বুঝতে পারছি না
+i think so = আমার তাই মনে হয়
+i do not think so = আমার তা মনে হয় না
+i hope so = আশা করি
+i agree = আমি একমত
+it does not matter = কিছু যায় আসে না
+not bad = খারাপ না
+no way = কোনোভাবেই না
+of course = অবশ্যই
+all right = ঠিক আছে
+let us go = চলো যাই
+go away = চলে যাও
+come on = আসো তো
+wait a minute = এক মিনিট দাঁড়াও
+just a moment = এক মুহূর্ত
+i will call you later = আমি তোমাকে পরে ফোন করব
+
+# grammar helpers
+there is = আছে @v
+there are = আছে @v
+there was = ছিল @v
+there were = ছিল @v
+a lot of = অনেক
+lots of = অনেক
+a lot = অনেক
+a little = একটু
+a few = কয়েকটি
+at least = অন্তত
+at last = অবশেষে
+at all = একদম
+each other = একে অপরকে
+so much = অনেক
+so many = অনেক
+too much = খুব বেশি
+how much = কত
+how many = কতগুলো
+right now = এখনই
+by the way = যাই হোক
+as soon as possible = যত তাড়াতাড়ি সম্ভব
+for example = উদাহরণস্বরূপ
+in fact = আসলে
+no one = কেউ না
+every day = প্রতিদিন
+this time = এবার
+next time = পরের বার
+last time = গতবার
+next week = আগামী সপ্তাহে
+last week = গত সপ্তাহে
+next month = আগামী মাসে
+last month = গত মাসে
+next year = আগামী বছর
+last year = গত বছর
+this morning = আজ সকালে
+last night = গতকাল রাতে
+in the morning = সকালে
+in the afternoon = বিকালে
+in the evening = সন্ধ্যায়
+at night = রাতে
+on time = সময়মতো
+in front of = সামনে
+next to = পাশে
